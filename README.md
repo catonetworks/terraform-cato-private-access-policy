@@ -2,6 +2,8 @@
 
 This module manages access policy rules for private applications.
 
+- *Note: This feature is currently in Early Availability (EA) and has been rolled out to a limited set of customer accounts for testing and validation purposes.*
+
 ## Dependencies
 The policy rules refer to private applications that must exist before a rule can be applied.
 See https://registry.terraform.io/modules/catonetworks/private-app/cato module for more information.
